@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="mehriddin flowgarithm if"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-24 04:22:23 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI0OzA0OjEyOjM2IFBNOzI5NjE="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI0OzA0OjIyOjIzIFBNOzE7MzA2Ng=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ballni kiriting&quot;" newline="True"/>
+            <input variable="ball"/>
+            <if expression="ball &gt;=60">
+                <then>
+                    <output expression="&quot; tabriklayman siz imtihondan o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;you failed&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

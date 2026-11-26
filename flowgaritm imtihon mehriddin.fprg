@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flowgaritm imtihon mehriddin"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:30:44 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjI1OjM3IFBNOzI5Njc="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjMwOjQ0IFBNOzE7MzA2OQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Jismoniyball" type="Integer" array="False" size=""/>
+            <declare name="Texnikball" type="Integer" array="False" size=""/>
+            <output expression="&quot;Jismoniyballni kiriting&quot;" newline="True"/>
+            <input variable="Jismoniyball"/>
+            <output expression="&quot;Texnikballni kiriting&quot;" newline="True"/>
+            <input variable="Texnikball"/>
+            <if expression="Jismoniyball&gt;=70 and Texnikball&gt;=75">
+                <then>
+                    <output expression="&quot;Tabriklaymiz siz imtihondan muvofaqiyatli o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Afsuski siz imtihondan o'tolmadingiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="talabaning ismi mehriddin"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:56:49 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjQ4OjI4IFBNOzI5NzI="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjU2OjQ5IFBNOzM7MzA4NA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Talabaningismi" type="String" array="False" size=""/>
+            <declare name="yoshi" type="Integer" array="False" size=""/>
+            <declare name="boyi" type="Integer" array="False" size=""/>
+            <declare name="vazni" type="Integer" array="False" size=""/>
+            <output expression="&quot;Talabaningismini kiriting&quot;" newline="True"/>
+            <input variable="Talabaningismi"/>
+            <output expression="&quot;yoshini kiriting&quot;" newline="True"/>
+            <input variable="yoshi"/>
+            <output expression="&quot;boyini kiriting&quot;" newline="True"/>
+            <input variable="boyi"/>
+            <output expression="&quot;vaznini kiriting&quot;" newline="True"/>
+            <input variable="vazni"/>
+        </body>
+    </function>
+</flowgorithm>

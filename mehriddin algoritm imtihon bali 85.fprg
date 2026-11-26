@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="mehriddin algoritm imtihon bali 85"/>
+        <attribute name="authors" value="ITpark"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-11-26 03:42:12 PM"/>
+        <attribute name="created" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjMwOjQ2IFBNOzI5NjM="/>
+        <attribute name="edited" value="SVRwYXJrO0RFU0tUT1AtMzFTT1VQVjsyMDI2LTExLTI2OzAzOjQyOjEyIFBNOzE7MzA2Nw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Ism" type="String" array="False" size=""/>
+            <declare name="Yosh" type="Integer" array="False" size=""/>
+            <declare name="Boyi" type="Integer" array="False" size=""/>
+            <declare name="ball" type="Integer" array="False" size=""/>
+            <declare name="Imtihonbali" type="Integer" array="False" size=""/>
+            <output expression="&quot;Ismingizni kiriting&quot;" newline="True"/>
+            <input variable="Ism"/>
+            <output expression="&quot;Yoshingizni kiriting&quot;" newline="True"/>
+            <input variable="Yosh"/>
+            <output expression="&quot;Boyingizni kiriting&quot;" newline="True"/>
+            <input variable="Boyi"/>
+            <output expression="&quot;Balingizni kiriting&quot;" newline="True"/>
+            <input variable="Ball"/>
+            <output expression="&quot;Imtihonbalingizni kiriting&quot;" newline="True"/>
+            <input variable="Imtihonbali"/>
+            <if expression="imtihonbali&gt;=80">
+                <then>
+                    <output expression="&quot;Tabriklaymiz siz imtihondan muvofaqiyatli o'tdingiz&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Afsuski siz o'taolmadingiz&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
